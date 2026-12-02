@@ -1,0 +1,37 @@
+{
+  "blockNumber": 52848980,
+  "ownerTreasuryAddress": "0xDa6e4E8F8E278d1F44Aa5534Bb57cF753364e432",
+  "ownerVaultAddress": "0xDa6e4E8F8E278d1F44Aa5534Bb57cF753364e432",
+  "internalTreasuryFeesUsd": 0,
+  "internalUnclaimedTreasuryFeesUsd": 0,
+  "internalCumulativeFeesUsd": 0,
+  "accounts": {},
+  "positions": [],
+  "orders": [],
+  "trades": [],
+  "receipts": {},
+  "usedDepositTxHashes": [],
+  "pool": {
+    "tvlUsd": 0,
+    "availableLiquidityUsd": 0,
+    "reservedOiUsd": 0,
+    "utilizationRate": 0,
+    "slpTotalSupply": 0,
+    "slpPrice": 1,
+    "apr24h": 0,
+    "traderNetPnlOffsetUsd": 0,
+    "maxUtilizationRate": 0.8,
+    "insuranceFundUsd": 0
+  },
+  "staking": {
+    "totalStakedSynt": 0,
+    "totalSyntMintedFromLosses": 0,
+    "accUsdcPerSynt": 0,
+    "distributedUsdcRewards": 0,
+    "pendingUnallocatedUsdc": 0,
+    "feeShareRate": 0.5,
+    "baseSyntPerLossUsd": 10,
+    "stakersCount": 0,
+    "estimatedApr": 0
+  }
+}

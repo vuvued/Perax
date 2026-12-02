@@ -1,0 +1,6 @@
+{
+  "name": "SYNTRA",
+  "description": "Decentralized Synthetic Perpetual Trading Platform on HyperEVM for BTC, ETH, and SOL with USDC margin.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
